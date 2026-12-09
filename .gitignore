@@ -1,0 +1,15 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Spring Boot
+**/target/
+**/application.properties
+
+# Environment files
+.env
+.env.*
+
+# Node
+**/node_modules/
+**/dist/
