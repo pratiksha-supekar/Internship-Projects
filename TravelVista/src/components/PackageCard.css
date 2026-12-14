@@ -1,0 +1,108 @@
+
+.package-card {
+  background: white;
+  border: 1px solid #e9eee9;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.package-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(35, 70, 45, 0.09);
+}
+
+.package-image {
+  height: 210px;
+  position: relative;
+  background: #e6eee7;
+  overflow: hidden;
+}
+
+.package-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.package-duration {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: white;
+  color: #416c4e;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.package-card-content {
+  padding: 20px;
+}
+
+.package-destination {
+  color: #4d8a62;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.package-card-content h3 {
+  margin: 9px 0 15px;
+  color: #26372d;
+  font-size: 20px;
+}
+
+.package-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  min-height: 42px;
+}
+
+.package-highlights span {
+  color: #68776c;
+  background: #f1f6f1;
+  padding: 6px 9px;
+  border-radius: 5px;
+  font-size: 11px;
+}
+
+.package-card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  border-top: 1px solid #edf0ed;
+  margin-top: 20px;
+  padding-top: 17px;
+}
+
+.package-card-bottom small {
+  color: #849087;
+  font-size: 11px;
+}
+
+.package-card-bottom h3 {
+  color: #3f8052;
+  margin: 5px 0 0;
+  font-size: 21px;
+}
+
+.package-card-bottom button {
+  background: #4d8a62;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 11px 14px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.package-card-bottom button:hover {
+  background: #356c49;
+}

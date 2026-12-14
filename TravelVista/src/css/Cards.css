@@ -1,0 +1,246 @@
+/* ========================================
+   DESTINATION CARD
+======================================== */
+
+.destination-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #e7ece7;
+  border-radius: 9px;
+  background: #fff;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.destination-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(29, 57, 40, 0.12);
+}
+
+/* IMAGE */
+
+.destination-image {
+  height: 230px;
+  position: relative;
+  overflow: hidden;
+  background: #e9eee9;
+}
+
+.destination-image-link {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.destination-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s ease;
+}
+
+.destination-card:hover .destination-image img {
+  transform: scale(1.07);
+}
+
+.image-tag {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  max-width: calc(100% - 75px);
+  padding: 7px 11px;
+  overflow: hidden;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.95);
+  color: #28634f;
+  font-size: 10px;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.heart-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.96);
+  color: #52645a;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+  transition: all 0.2s ease;
+}
+
+.heart-btn:hover {
+  transform: scale(1.08);
+  color: #c74e5b;
+}
+
+.heart-btn.saved {
+  color: #d34e5c;
+  background: #fff1f2;
+}
+
+.destination-image-bottom {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 28px 14px 13px;
+  background: linear-gradient(
+    transparent,
+    rgba(11, 28, 21, 0.75)
+  );
+  color: #fff;
+}
+
+.destination-image-bottom > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 10px;
+}
+
+.destination-rating {
+  color: #ffe3a4;
+  font-weight: 700;
+}
+
+/* INFORMATION */
+
+.destination-info {
+  padding: 18px;
+}
+
+.destination-card-topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.destination-region {
+  color: #72917c;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.destination-duration {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #7b8980;
+  font-size: 10px;
+}
+
+.destination-info h3 {
+  margin: 0 0 9px;
+  color: #263b30;
+  font-size: 21px;
+  line-height: 1.3;
+}
+
+.destination-info h3 a:hover {
+  color: #28634f;
+}
+
+.destination-description {
+  min-height: 57px;
+  margin: 0;
+  color: #78847c;
+  font-size: 11px;
+  line-height: 1.75;
+}
+
+.card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 17px;
+  padding-top: 14px;
+  border-top: 1px solid #e9eee9;
+}
+
+.destination-price {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.destination-price > small {
+  color: #849087;
+  font-size: 9px;
+}
+
+.destination-price > span {
+  color: #263b30;
+  white-space: nowrap;
+}
+
+.destination-price strong {
+  font-size: 19px;
+}
+
+.destination-price > span small {
+  color: #849087;
+  font-size: 9px;
+}
+
+.view-details-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  color: #28634f;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: gap 0.2s ease;
+}
+
+.view-details-link:hover {
+  gap: 10px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+  .destination-image {
+    height: 215px;
+  }
+}
+
+@media (max-width: 650px) {
+  .destination-image {
+    height: 230px;
+  }
+
+  .destination-info {
+    padding: 17px;
+  }
+
+  .destination-info h3 {
+    font-size: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .destination-card,
+  .destination-card * {
+    transition-duration: 0.01ms !important;
+  }
+}

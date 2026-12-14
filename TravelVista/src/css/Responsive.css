@@ -1,0 +1,625 @@
+
+/* =====================================
+   TRAVELVISTA - DAY 31 RESPONSIVE DESIGN
+===================================== */
+
+/* GLOBAL RESPONSIVE SETTINGS */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.container {
+  width: min(90%, 1200px);
+  margin-inline: auto;
+}
+
+/* =====================================
+   NAVIGATION BAR
+===================================== */
+
+.site-header {
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #ffffff;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+}
+
+.nav-wrap {
+  min-height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 23px;
+  font-weight: 800;
+  color: #245b42;
+  white-space: nowrap;
+}
+
+.brand span span {
+  color: #78a982;
+}
+
+.brand-mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: #34463a;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #4d8a62;
+}
+
+.nav-links .nav-cta {
+  background: #245b42;
+  color: white;
+  padding: 11px 18px;
+  border-radius: 7px;
+}
+
+.nav-links .nav-cta:hover {
+  background: #183f2d;
+  color: white;
+}
+
+.nav-favorites {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.mobile-menu {
+  display: none;
+  border: none;
+  background: transparent;
+  color: #245b42;
+  cursor: pointer;
+  padding: 8px;
+}
+
+/* =====================================
+   DESTINATION CARDS
+===================================== */
+
+.destination-grid,
+.destinations-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  width: 100%;
+}
+
+.destination-card {
+  min-width: 0;
+  height: 100%;
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #e9eee9;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.04);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.destination-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.09);
+}
+
+.destination-image {
+  height: 225px;
+  position: relative;
+  overflow: hidden;
+}
+
+.destination-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.destination-card:hover .destination-image img {
+  transform: scale(1.06);
+}
+
+.destination-info {
+  padding: 19px;
+}
+
+.destination-info h3 {
+  font-size: 21px;
+  color: #1e3d2b;
+  margin: 12px 0;
+}
+
+.card-location {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #718078;
+  font-size: 13px;
+}
+
+.rating {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #d69b32;
+}
+
+.card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  border-top: 1px solid #edf0ed;
+  padding-top: 15px;
+  margin-top: 15px;
+}
+
+.card-bottom strong {
+  color: #245b42;
+}
+
+.card-bottom small {
+  color: #718078;
+}
+
+.view-details {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #245b42;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.image-tag {
+  position: absolute;
+  top: 13px;
+  left: 13px;
+  background: white;
+  color: #245b42;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.heart-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border: none;
+  border-radius: 50%;
+  background: white;
+  color: #245b42;
+  cursor: pointer;
+}
+
+.heart-btn.saved {
+  color: #e05265;
+}
+
+/* =====================================
+   PACKAGE CARDS
+===================================== */
+
+.packages-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.package-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: 100%;
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.package-image-wrapper {
+  width: 100%;
+  height: 220px;
+  flex-shrink: 0;
+}
+
+.package-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 20px;
+}
+
+.package-content h3 {
+  overflow-wrap: anywhere;
+}
+
+.package-includes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.package-includes span {
+  background: #f0f5f0;
+  color: #526b58;
+  padding: 6px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+
+.package-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 18px;
+}
+
+.package-card-footer strong {
+  display: block;
+  color: #245b42;
+  font-size: 20px;
+}
+
+.package-details-btn {
+  border: none;
+  background: #245b42;
+  color: white;
+  border-radius: 7px;
+  padding: 11px 14px;
+  cursor: pointer;
+}
+
+/* =====================================
+   FORMS AND INPUTS
+===================================== */
+
+.contact-section {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  align-items: start;
+  gap: 45px;
+  padding-top: 65px;
+  padding-bottom: 65px;
+}
+
+.contact-form {
+  width: 100%;
+  min-width: 0;
+  padding: 30px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.contact-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #34463a;
+  font-weight: 600;
+  font-size: 14px;
+  min-width: 0;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid #dce4dd;
+  border-radius: 7px;
+  font-size: 14px;
+  outline: none;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  border-color: #528365;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+/* =====================================
+   HERO AND GENERAL SECTIONS
+===================================== */
+
+.page-hero,
+.packages-hero {
+  width: 100%;
+  max-width: 100%;
+}
+
+.section {
+  padding-top: 55px;
+  padding-bottom: 55px;
+}
+
+.listing-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.search-box,
+.select-box {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* 
+   TABLET RESPONSIVENESS
+*/
+
+@media (max-width: 1024px) {
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .destination-grid,
+  .destinations-grid,
+  .packages-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .contact-section {
+    gap: 25px;
+  }
+
+}
+
+/* 
+   MOBILE NAVIGATION
+ */
+
+@media (max-width: 768px) {
+
+  .nav-wrap {
+    min-height: 68px;
+  }
+
+  .mobile-menu {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    width: 100%;
+    padding: 20px 5%;
+    background: white;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.08);
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links a {
+    padding: 13px 5px;
+    border-bottom: 1px solid #edf0ed;
+  }
+
+  .nav-links .nav-cta {
+    text-align: center;
+    margin-top: 12px;
+  }
+
+  .destination-grid,
+  .destinations-grid,
+  .packages-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 17px;
+  }
+
+  .contact-section {
+    grid-template-columns: 1fr;
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+
+  .contact-form {
+    padding: 22px;
+  }
+
+  .packages-section {
+    padding: 40px 5%;
+  }
+
+  .packages-hero {
+    padding: 40px 5%;
+  }
+
+}
+
+/* 
+   SMALL MOBILE
+ */
+
+@media (max-width: 520px) {
+
+  .container {
+    width: 92%;
+  }
+
+  .destination-grid,
+  .destinations-grid,
+  .packages-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .destination-image {
+    height: 220px;
+  }
+
+  .destination-info {
+    padding: 16px;
+  }
+
+  .destination-info h3 {
+    font-size: 19px;
+  }
+
+  .package-image-wrapper {
+    height: 205px;
+  }
+
+  .package-content {
+    padding: 16px;
+  }
+
+  .package-card-footer {
+    flex-wrap: wrap;
+  }
+
+  .package-details-btn {
+    flex: 1;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-form {
+    padding: 18px;
+  }
+
+  .section {
+    padding-top: 35px;
+    padding-bottom: 35px;
+  }
+
+  .listing-toolbar {
+    align-items: stretch;
+  }
+
+  .filters {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .search-box,
+  .select-box {
+    width: 100%;
+  }
+
+}
+
+/* 
+   VERY SMALL DEVICES
+ */
+
+@media (max-width: 360px) {
+
+  .brand {
+    font-size: 20px;
+  }
+
+  .destination-info h3 {
+    font-size: 17px;
+  }
+
+  .card-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .package-card-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .package-details-btn {
+    width: 100%;
+  }
+
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

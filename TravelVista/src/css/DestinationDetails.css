@@ -1,0 +1,181 @@
+.details-page {
+  background: #fafbf8;
+}
+
+.details-cover {
+  min-height: 460px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+  padding: 45px 0;
+  color: white;
+}
+
+.details-cover-content {
+  width: 100%;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 55px;
+  color: white;
+  font-size: 13px;
+}
+
+.details-cover h1 {
+  font-size: clamp(40px, 6vw, 65px);
+  margin: 12px 0;
+}
+
+.detail-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.detail-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+}
+
+.destination-detail-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 60px;
+  padding-top: 65px;
+  padding-bottom: 80px;
+}
+
+.destination-detail-main {
+  min-width: 0;
+}
+
+.details-description h2 {
+  font-size: 36px;
+  margin: 15px 0;
+}
+
+.details-description > p,
+.detail-copy,
+.detail-muted {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.destination-detail-section {
+  margin-top: 38px;
+}
+
+.destination-detail-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 17px;
+  color: var(--green);
+}
+
+.destination-detail-heading h2 {
+  color: var(--text);
+  font-size: 20px;
+}
+
+.attraction-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding-left: 20px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.attraction-list li {
+  padding: 5px 0;
+}
+
+.destination-booking-card {
+  align-self: start;
+}
+
+.booking-card {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 27px;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+
+.price-large {
+  color: var(--green);
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.price-large small {
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.estimated-budget {
+  display: flex;
+  gap: 12px;
+  padding: 15px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  color: var(--green);
+}
+
+.estimated-budget div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.estimated-budget strong {
+  color: var(--text);
+  font-size: 13px;
+}
+
+.estimated-budget span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+@media (max-width: 800px) {
+  .destination-detail-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .details-cover {
+    min-height: 390px;
+  }
+}
+
+@media (max-width: 550px) {
+  .attraction-list {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-meta {
+    gap: 12px;
+  }
+
+  .details-description h2 {
+    font-size: 29px;
+  }
+}
